@@ -1,4 +1,6 @@
-# arXiv Parser
+# arXivpy
+
+See more examples [here](http://arxiv.org/help/api/user-manual#response_example).
 
 Table for search query prefixes.
 
