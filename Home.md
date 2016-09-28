@@ -18,7 +18,7 @@ Table for search query prefixes.
 
 example:
 
-http://export.arxiv.org/api/query?search_query=au:del_maestro+ANDNOT+ti:checkerboard
+- http://export.arxiv.org/api/query?search_query=au:del_maestro+ANDNOT+ti:checkerboard
 
 Table for search query boolean operators
 
