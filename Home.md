@@ -1,6 +1,6 @@
-# Arxiv Parser
+# arXiv Parser
 
-Table for search query prefixes (we )
+Table for search query prefixes.
 
 | prefix | explanation |
 | :------------- |:-------------| 
@@ -22,7 +22,7 @@ Table for search query boolean operators
 | OR |
 | ANDNOT |
 
-This is table for abbreviation for Arxiv query (see more at the end of this [page](http://arxiv.org/help/api/user-manual#python_simple_example)) 
+This is table for abbreviation for arXiv query for Subject Category (see more at the end of this [page](http://arxiv.org/help/api/user-manual#python_simple_example))
 
 | Abbreviation | Full name |
 | :------------- |:-------------| 
