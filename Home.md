@@ -1,5 +1,27 @@
 # Arxiv Parser
 
+Table for search query prefixes (we )
+
+| prefix | explanation |
+| :------------- |:-------------| 
+| ti | Title |
+| au | Author |
+| abs | Abstract |
+| co | Comment |
+| jr | Journal Reference |
+| cat | Subject Category |
+| rn | Report Number |
+| id | Id (use id_list instead) |
+| all | All of the above |
+
+Table for search query boolean operators
+
+| Table: search_query Boolean operators | 
+| :------------- |
+| AND |
+| OR |
+| ANDNOT |
+
 This is table for abbreviation for Arxiv query (see more at the end of this [page](http://arxiv.org/help/api/user-manual#python_simple_example)) 
 
 | Abbreviation | Full name |
