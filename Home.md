@@ -16,6 +16,10 @@ Table for search query prefixes.
 | id | Id (use id_list instead) |
 | all | All of the above |
 
+example:
+
+http://export.arxiv.org/api/query?search_query=au:del_maestro+ANDNOT+ti:checkerboard
+
 Table for search query boolean operators
 
 | Table: search_query Boolean operators | 
@@ -23,6 +27,22 @@ Table for search query boolean operators
 | AND |
 | OR |
 | ANDNOT |
+
+example:
+- http://export.arxiv.org/api/query?search_query=au:del_maestro+AND+ti:checkerboard
+- http://export.arxiv.org/api/query?search_query=au:del_maestro+ANDNOT+ti:checkerboard
+
+
+Table: search_query grouping operators
+
+symbol | encoding | explanation
+| :------------- | :------------- | :------------- |
+| ( ) | %28 %29 | Used to group Boolean expressions for Boolean operator precedence. | 
+| double quotes | %22 %22 | Used to group multiple words into phrases to search a particular field. |
+| space | + | Used to extend a search_query to include multiple fields. |
+
+example:
+- http://export.arxiv.org/api/query?search_query=au:del_maestro+AND+ti:%22quantum+criticality%22
 
 This is table for abbreviation for arXiv query for Subject Category (see more at the end of this [page](http://arxiv.org/help/api/user-manual#python_simple_example))
 
