@@ -42,7 +42,8 @@ symbol | encoding | explanation
 | space | + | Used to extend a search_query to include multiple fields. |
 
 example:
-- http://export.arxiv.org/api/query?search_query=au:del_maestro+AND+ti:%22quantum+criticality%22
+- http://export.arxiv.org/api/query?search_query=au:del_maestro+ANDNOT+%28ti:checkerboard+OR+ti:Pyrochlore%29 (all of the articles by the author Adrian DelMaestro with titles that did not contain the words checkerboard, OR Pyrochore)
+- http://export.arxiv.org/api/query?search_query=au:del_maestro+AND+ti:%22quantum+criticality%22 (all of the articles by the author Adrian DelMaestro with titles that contain quantum criticality)
 
 This is table for abbreviation for arXiv query for Subject Category (see more at the end of this [page](http://arxiv.org/help/api/user-manual#python_simple_example))
 
